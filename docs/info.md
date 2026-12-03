@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+A 4:1 multiplexer (MUX) is a combinational digital circuit that selects four main input signals and forwards it to a single output based on the values of the selection lines. 
 
 ## How to test
 
-Explain how to use your project
+This project can be used in data rounting, communication systems, and Microprocessors & Memory, as its selection capacity is really suitable on these applications.  
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+1 LED, 3 Not gates, 2 Not gates, 8 And Gates, Voltage source (battery), wires
